@@ -1,0 +1,13 @@
+{
+  "name": "nivodesk",
+  "version": "1.2.0",
+  "description": "Notion tasks and a focus timer in one light app.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

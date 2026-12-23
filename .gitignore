@@ -1,0 +1,16 @@
+# Local environment files may contain API keys and passwords.
+.env*
+
+# Local app data and generated package archives.
+/data/
+/nivodesk.zip
+
+# Dependencies and logs.
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local keys and certificates.
+*.pem
+*.key
